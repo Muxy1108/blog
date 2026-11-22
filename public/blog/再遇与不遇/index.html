@@ -272,8 +272,7 @@
    
   main img {
       display: block;
-      width: auto;
-      max-width: 100%;
+      width: 100%;
       height: auto;
       margin: 1.5em auto;
       border-radius: 4px;
@@ -387,6 +386,32 @@
     --visited-color: #A0B9DA;
     --blockquote-color: #A4B0BE;
   }
+
+
+  
+   
+  main pre.literary-text {
+      font-family: var(--font-secondary);
+      font-size: 1em;
+      font-weight: inherit;
+      line-height: 1.9;
+      color: var(--text-color);
+
+      background: transparent;
+      border: none;
+      border-left: 2px solid var(--blockquote-color);
+      border-radius: 0;
+
+      padding: 0 0 0 1em;
+      margin: 1.5em 0;
+
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      text-indent: 0;
+  }
+
+
+
 
 
 </style>
