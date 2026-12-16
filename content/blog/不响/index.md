@@ -6,6 +6,7 @@ draft: false
 
 categories:
   - life
+  - books
 
 tags:
   - 回忆
